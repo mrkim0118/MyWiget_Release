@@ -26,6 +26,8 @@
 - **주식 차트**: 종목마다 현재가, 전일 대비 등락, 영역 차트 (상승 빨강, 하락 파랑), 마우스를 올리면 그 시점 값 표시
 - **차트 단위**: 분봉·일봉·주봉·월봉
 - **내 종목**: 국내·해외 주식과 지수를 검색해 추가하거나 삭제
+- **환율·금·유가·코인**: 달러·엔·유로·위안 환율, 국제·국내 금, WTI 유가, 업비트 코인(비트코인·이더리움 등)을 주식처럼 추가. 자주 쓰는 항목은 추가 창에 바로 나옵니다
+- **Windows 시작 시 실행**: 처음 실행하면 시작 프로그램에 등록되고, 트레이 메뉴에서 켜고 끌 수 있습니다
 - **트레이 메뉴**: 위젯별 표시/숨김, 항상 위, 투명도, 갱신 주기, 위치 초기화, 업데이트 확인, 종료
 - **위젯 우클릭 메뉴**: 날씨 카드를 우클릭하면 지역 설정, 증시 카드를 우클릭하면 차트 단위와 종목 설정
 - **업데이트 확인**: 실행할 때 최신 릴리스를 확인하고, 새 버전이 있으면 받아서 설치할지 묻습니다
@@ -59,6 +61,7 @@
 | 차트 단위 | 분봉 / 일봉 / 주봉 / 월봉 |
 | 종목 | 종목 추가…(검색) / 종목 삭제 |
 | 항상 위, 투명도, 갱신 주기 | 창 옵션 |
+| Windows 시작 시 실행 | 시작 프로그램 등록 켜기·끄기 |
 | 지금 새로고침, 위치 초기화, 업데이트 확인, 종료 | 동작 |
 
 ## 데이터와 설정
@@ -74,7 +77,8 @@
 
 - 주식 데이터는 네이버 증권의 비공식 API를 사용하므로 예고 없이 바뀔 수 있습니다.
 - 해외 종목(나스닥 등)은 분봉이 없어 분봉 모드에서 "데이터가 없는 종목"으로 표시됩니다.
-- 분봉은 가장 최근 거래일 하루치만 보여줍니다.
+- 분봉은 가장 최근 거래일 하루치만 보여줍니다 (코인은 최근 24시간, 10분 간격).
+- 금·유가는 장중 시세가 없어 분봉 모드에서 "데이터가 없는 종목"으로 표시되고, 주봉·월봉은 약 1년치 일별 시세로 만듭니다.
 - Windows 위치 서비스가 꺼져 있으면 IP 기반(ipwho.is)으로 위치를 찾아 수십 km 틀릴 수 있습니다. 지역 이름을 얻기 위해 좌표를 bigdatacloud.net에 보냅니다.
 
 
@@ -83,4 +87,4 @@
 - [Tauri](https://tauri.app/), [tauri-plugin-window-state](https://github.com/tauri-apps/plugins-workspace)
 - [TradingView Lightweight Charts](https://www.tradingview.com/lightweight-charts/)
 - [ureq](https://github.com/algesten/ureq)
-- 데이터: [Open-Meteo](https://open-meteo.com/), 네이버 증권, [OpenStreetMap Nominatim](https://nominatim.org/), [BigDataCloud](https://www.bigdatacloud.com/), [ipwho.is](https://ipwho.is/)
+- 데이터: [Open-Meteo](https://open-meteo.com/), 네이버 증권, [업비트](https://upbit.com/), [OpenStreetMap Nominatim](https://nominatim.org/), [BigDataCloud](https://www.bigdatacloud.com/), [ipwho.is](https://ipwho.is/)
