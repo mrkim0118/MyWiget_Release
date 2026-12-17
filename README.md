@@ -27,6 +27,8 @@ Get the latest installer from the [Releases](https://github.com/mrkim0118/MyWige
 - **Chart interval**: minute, day, week or month candles.
 - **Your own symbols**: search and add Korean or overseas stocks and indices, or remove any of them.
 - **Exchange rates, gold, oil, coins**: add USD/JPY/EUR/CNY rates, international and Korean gold, WTI oil, and Upbit coins (Bitcoin, Ethereum and more) the same way as stocks; common ones are listed in the add window.
+- **Resizable widgets**: drag a widget's bottom-right corner to scale it with its aspect ratio kept; each widget remembers its own size.
+- **Target price alerts**: set a target per symbol; it is drawn as a dashed line inside the chart with the distance in %, and a popup appears once when the price reaches it.
 - **Start with Windows**: registered as a startup program on first run; turn it off or on from the tray menu.
 - **Tray menu**: show/hide each widget, always on top, transparency, refresh interval, reset positions, update check, quit.
 - **Widget right-click menu**: right-click the weather card for region settings, or the market card for chart interval and symbols.
@@ -50,6 +52,8 @@ Run the installer, then start MyWidget from the Desktop or Start menu. The widge
 | Hover a chart | Show the date and value at that point |
 | Right-click the weather widget | Region, refresh, transparency, hide |
 | Right-click the market widget | Chart interval, add/remove symbols, refresh, transparency, hide |
+| Right-click a symbol | Set or clear its target price |
+| Drag the bottom-right corner | Resize the widget (60–200%, saved); right-click > Reset size to undo |
 | Right-click the tray icon | All settings, update check and Quit |
 
 ### Tray menu
@@ -63,6 +67,10 @@ Run the installer, then start MyWidget from the Desktop or Start menu. The widge
 | Always on top, Transparency, Refresh interval | Window options |
 | Start with Windows | Turn startup launch on or off |
 | Refresh now, Reset positions, Check for updates, Quit | Actions |
+
+### Target price
+
+Right-click a symbol in the market widget and choose **Set target price…**. If the target is above the current price you are alerted when it rises to it; if below, when it falls to it. The alert pops up once; set the target again to re-arm it. Prices are checked at each refresh.
 
 ## Data & Settings
 
