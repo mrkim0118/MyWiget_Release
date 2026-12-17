@@ -33,6 +33,7 @@ Get the latest installer from the [Releases](https://github.com/mrkim0118/MyWige
 - **D-day**: a separate widget counting down to dates you add, either a fixed date or every month on a given day (payday); the nearest comes first.
 - **Quick memo**: a separate memo widget that saves as you type; like Sticky Notes, you write straight on the card.
 - **Background colors**: right-click any widget > Background color to pick a preset or any color; text turns dark on light colors.
+- **Calendar**: a monthly calendar widget with Korean public holidays (including Lunar New Year and Chuseok) in red and your D-days marked with a dot; ‹ › move between months.
 - **Clipboard history**: remembers the last 20 texts you copied; press `Ctrl+Shift+Q` (or use the tray) to open the list and click one to copy it again. Kept in memory only, never written to disk.
 - **Boss key**: press `Ctrl+Shift+H` anywhere to hide every widget and chart window at once; press it again to bring back exactly those windows.
 - **Start with Windows**: registered as a startup program on first run; turn it off or on from the tray menu.
@@ -72,7 +73,7 @@ Run the installer, then start MyWidget from the Desktop or Start menu. The widge
 | Chart interval | Minute / Day / Week / Month |
 | Symbols | Add symbol… (search) / Remove symbol |
 | Always on top, Transparency, Refresh interval | Window options |
-| D-day widget, Memo widget | Show or hide each widget |
+| D-day widget, Memo widget, Calendar widget | Show or hide each widget |
 | Clipboard history | Open the list of recent copies (`Ctrl+Shift+Q`) |
 | Hide all windows / Show hidden windows | Boss key, same as `Ctrl+Shift+H` |
 | Start with Windows | Turn startup launch on or off |
@@ -100,6 +101,7 @@ Delete the folder to reset everything.
 - Stock data comes from Naver Finance's unofficial API, which may change without notice.
 - Overseas symbols (e.g. NASDAQ) have no minute candles; their chart shows a "no data" note in minute mode.
 - Minute candles show only the latest trading session (coins: the last 24 hours in 10-minute steps).
+- Holidays come from [Nager.Date](https://date.nager.at); without internet the calendar shows weekends only.
 - Clipboard history keeps text only (not images or files), and checks for new copies twice a second, so copies made faster than that keep only the last one. `Ctrl+Shift+V` was avoided because Chrome and Office use it for paste as plain text.
 - The boss key is fixed to `Ctrl+Shift+H`. If another program already uses it, only the tray menu item works.
 - Trend lines show in the widget only when both points fall within its last 60 candles. Korean and overseas stocks give at most 110 candles in the large chart.
