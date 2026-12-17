@@ -24,11 +24,12 @@ Get the latest installer from the [Releases](https://github.com/mrkim0118/MyWige
 - **Sky-colored card**: the weather card's background follows the current weather and time of day.
 - **Location**: your current location by default (Windows location service, falling back to IP), or any region you search for.
 - **Stock charts**: price, change from the previous close, and an area chart per symbol (red up, blue down); hover to see the value at a point.
-- **Chart interval**: minute, day, week or month candles.
+- **Chart interval**: minute, day, week, month or year candles.
+- **Market layout**: right-click the market widget > Symbol layout to stack symbols vertically, in one horizontal row, or in a grid.
 - **Your own symbols**: search and add Korean or overseas stocks and indices, or remove any of them.
 - **Exchange rates, gold, oil, coins**: add USD/JPY/EUR/CNY rates, international and Korean gold, WTI oil, and Upbit coins (Bitcoin, Ethereum and more) the same way as stocks; common ones are listed in the add window.
 - **Large chart with trend lines**: double-click a symbol to open a big chart (up to 200 candles) that zooms with the mouse wheel and pans by dragging; draw trend lines by clicking two points. Lines extend to the latest candle and also show in the widget.
-- **Resizable widgets**: drag a widget's bottom-right corner to scale it with its aspect ratio kept; each widget remembers its own size.
+- **Resizable widgets**: drag any corner to scale a widget with its aspect ratio kept, or drag an edge to change only its width or height; the opposite side stays in place and each widget remembers its own size.
 - **Target price alerts**: set a target per symbol; it is drawn as a dashed line inside the chart with the distance in %, and a popup appears once when the price reaches it.
 - **D-day**: a separate widget counting down to dates you add, either a fixed date or every month on a given day (payday); the nearest comes first.
 - **Quick memo**: a separate memo widget that saves as you type; like Sticky Notes, you write straight on the card.
@@ -61,7 +62,8 @@ Run the installer, then start MyWidget from the Desktop or Start menu. The widge
 | Right-click the market widget | Chart interval, add/remove symbols, refresh, transparency, hide |
 | Double-click a symbol | Open its large chart (zoom, pan, trend lines) |
 | Right-click a symbol | Open its large chart, or set or clear its target price |
-| Drag the bottom-right corner | Resize the widget (60–200%, saved); right-click > Reset size to undo |
+| Drag a corner | Scale the widget, aspect ratio kept (60–200%, saved) |
+| Drag an edge | Change only the width or height (saved); right-click > Reset size undoes both |
 | Right-click the tray icon | All settings, update check and Quit |
 
 ### Tray menu
@@ -70,7 +72,7 @@ Run the installer, then start MyWidget from the Desktop or Start menu. The widge
 |---|---|
 | Weather / market widget | Show or hide each widget |
 | Weather region | Current location (auto) or Search region… |
-| Chart interval | Minute / Day / Week / Month |
+| Chart interval | Minute / Day / Week / Month / Year |
 | Symbols | Add symbol… (search) / Remove symbol |
 | Always on top, Transparency, Refresh interval | Window options |
 | D-day widget, Memo widget, Calendar widget | Show or hide each widget |
@@ -105,7 +107,7 @@ Delete the folder to reset everything.
 - Clipboard history keeps text only (not images or files), and checks for new copies twice a second, so copies made faster than that keep only the last one. `Ctrl+Shift+V` was avoided because Chrome and Office use it for paste as plain text.
 - The boss key is fixed to `Ctrl+Shift+H`. If another program already uses it, only the tray menu item works.
 - Trend lines show in the widget only when both points fall within its last 60 candles. Korean and overseas stocks give at most 110 candles in the large chart.
-- Gold and oil have no intraday data, so they show a "no data" note in minute mode. Their week and month charts are built from about one year of daily prices.
+- Gold and oil have no intraday data, so they show a "no data" note in minute mode. Their week and month charts are built from about one year of daily prices, and year charts from about five years.
 - Without Windows location service, the current location comes from IP geolocation (ipwho.is) and can be off by tens of kilometers. Coordinates are sent to bigdatacloud.net to get the place name.
 
 
