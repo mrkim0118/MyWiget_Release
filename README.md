@@ -27,8 +27,14 @@ Get the latest installer from the [Releases](https://github.com/mrkim0118/MyWige
 - **Chart interval**: minute, day, week or month candles.
 - **Your own symbols**: search and add Korean or overseas stocks and indices, or remove any of them.
 - **Exchange rates, gold, oil, coins**: add USD/JPY/EUR/CNY rates, international and Korean gold, WTI oil, and Upbit coins (Bitcoin, Ethereum and more) the same way as stocks; common ones are listed in the add window.
+- **Large chart with trend lines**: double-click a symbol to open a big chart (up to 200 candles) that zooms with the mouse wheel and pans by dragging; draw trend lines by clicking two points. Lines extend to the latest candle and also show in the widget.
 - **Resizable widgets**: drag a widget's bottom-right corner to scale it with its aspect ratio kept; each widget remembers its own size.
 - **Target price alerts**: set a target per symbol; it is drawn as a dashed line inside the chart with the distance in %, and a popup appears once when the price reaches it.
+- **D-day**: a separate widget counting down to dates you add, either a fixed date or every month on a given day (payday); the nearest comes first.
+- **Quick memo**: a separate memo widget that saves as you type; like Sticky Notes, you write straight on the card.
+- **Background colors**: right-click any widget > Background color to pick a preset or any color; text turns dark on light colors.
+- **Clipboard history**: remembers the last 20 texts you copied; press `Ctrl+Shift+Q` (or use the tray) to open the list and click one to copy it again. Kept in memory only, never written to disk.
+- **Boss key**: press `Ctrl+Shift+H` anywhere to hide every widget and chart window at once; press it again to bring back exactly those windows.
 - **Start with Windows**: registered as a startup program on first run; turn it off or on from the tray menu.
 - **Tray menu**: show/hide each widget, always on top, transparency, refresh interval, reset positions, update check, quit.
 - **Widget right-click menu**: right-click the weather card for region settings, or the market card for chart interval and symbols.
@@ -52,7 +58,8 @@ Run the installer, then start MyWidget from the Desktop or Start menu. The widge
 | Hover a chart | Show the date and value at that point |
 | Right-click the weather widget | Region, refresh, transparency, hide |
 | Right-click the market widget | Chart interval, add/remove symbols, refresh, transparency, hide |
-| Right-click a symbol | Set or clear its target price |
+| Double-click a symbol | Open its large chart (zoom, pan, trend lines) |
+| Right-click a symbol | Open its large chart, or set or clear its target price |
 | Drag the bottom-right corner | Resize the widget (60–200%, saved); right-click > Reset size to undo |
 | Right-click the tray icon | All settings, update check and Quit |
 
@@ -65,6 +72,9 @@ Run the installer, then start MyWidget from the Desktop or Start menu. The widge
 | Chart interval | Minute / Day / Week / Month |
 | Symbols | Add symbol… (search) / Remove symbol |
 | Always on top, Transparency, Refresh interval | Window options |
+| D-day widget, Memo widget | Show or hide each widget |
+| Clipboard history | Open the list of recent copies (`Ctrl+Shift+Q`) |
+| Hide all windows / Show hidden windows | Boss key, same as `Ctrl+Shift+H` |
 | Start with Windows | Turn startup launch on or off |
 | Refresh now, Reset positions, Check for updates, Quit | Actions |
 
@@ -72,11 +82,15 @@ Run the installer, then start MyWidget from the Desktop or Start menu. The widge
 
 Right-click a symbol in the market widget and choose **Set target price…**. If the target is above the current price you are alerted when it rises to it; if below, when it falls to it. The alert pops up once; set the target again to re-arm it. Prices are checked at each refresh.
 
+### Large chart
+
+Wheel to zoom, drag to pan, **Fit all** to reset the view. Press **Draw trend line**, click a start point and an end point; a dashed preview follows the mouse and Esc cancels. Lines are saved per symbol and chart unit. **Remove last line** and **Remove all lines** act on the current unit.
+
 ## Data & Settings
 
 | Data | Location |
 |---|---|
-| Settings (symbols, region, options) | `%APPDATA%\com.manggdy.mywidget\settings.json` |
+| Settings (symbols, region, options, D-days, memo, trend lines) | `%APPDATA%\com.manggdy.mywidget\settings.json` |
 | Widget positions | `%APPDATA%\com.manggdy.mywidget\.window-state.json` |
 
 Delete the folder to reset everything.
@@ -86,6 +100,9 @@ Delete the folder to reset everything.
 - Stock data comes from Naver Finance's unofficial API, which may change without notice.
 - Overseas symbols (e.g. NASDAQ) have no minute candles; their chart shows a "no data" note in minute mode.
 - Minute candles show only the latest trading session (coins: the last 24 hours in 10-minute steps).
+- Clipboard history keeps text only (not images or files), and checks for new copies twice a second, so copies made faster than that keep only the last one. `Ctrl+Shift+V` was avoided because Chrome and Office use it for paste as plain text.
+- The boss key is fixed to `Ctrl+Shift+H`. If another program already uses it, only the tray menu item works.
+- Trend lines show in the widget only when both points fall within its last 60 candles. Korean and overseas stocks give at most 110 candles in the large chart.
 - Gold and oil have no intraday data, so they show a "no data" note in minute mode. Their week and month charts are built from about one year of daily prices.
 - Without Windows location service, the current location comes from IP geolocation (ipwho.is) and can be off by tens of kilometers. Coordinates are sent to bigdatacloud.net to get the place name.
 
